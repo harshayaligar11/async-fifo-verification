@@ -1,0 +1,9 @@
+50 random seeds on each of 5 tests. The clock pair changes with the seed.
+Simulator: Verilator 5.054. Regenerate with: cd sim && make seeds
+
+smoke: 50 of 50 seeds passed
+fill_drain: 50 of 50 seeds passed
+random: 50 of 50 seeds passed
+stream: 50 of 50 seeds passed
+reset_mid: 50 of 50 seeds passed
+SEEDS: 250 of 250 runs passed

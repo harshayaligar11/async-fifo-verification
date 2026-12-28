@@ -1,0 +1,63 @@
+Merged coverage report: 5 tests x 6 clock pairs x 3 seeds = 90 runs
+Simulator: Verilator 5.054. Regenerate with: cd sim && make cov
+
+REGRESSION: 90 of 90 passed
+COVER PROPERTIES                    8/8     100.0%
+    ok   c_back2back_writes                            12111
+    ok   c_empty_rises                                 4578
+    ok   c_full_falls                                  4007
+    ok   c_full_rises                                  4045
+    ok   c_read_when_empty                             28090
+    ok   c_rptr_wrap                                   616
+    ok   c_wptr_wrap                                   658
+    ok   c_write_when_full                             25747
+FUNCTIONAL cg_clocks                3/3     100.0%
+    ok   cg_clocks.cp_ratio.read_faster                30
+    ok   cg_clocks.cp_ratio.same                       15
+    ok   cg_clocks.cp_ratio.write_faster               45
+FUNCTIONAL cg_read                 13/13    100.0%
+    ok   cg_read.cp_empty.empty                        38684
+    ok   cg_read.cp_empty.not_empty                    81898
+    ok   cg_read.cp_inc.idle                           70015
+    ok   cg_read.cp_inc.req                            50567
+    ok   cg_read.cp_level.empty                        28999
+    ok   cg_read.cp_level.full                         44555
+    ok   cg_read.cp_level.high                         12749
+    ok   cg_read.cp_level.low                          23443
+    ok   cg_read.cp_level.mid                          10836
+    ok   cg_read.x_inc_empty.<idle,empty>              10594
+    ok   cg_read.x_inc_empty.<idle,not_empty>          59421
+    ok   cg_read.x_inc_empty.<req,empty>               28090
+    ok   cg_read.x_inc_empty.<req,not_empty>           22477
+FUNCTIONAL cg_reset                 5/5     100.0%
+    ok   cg_reset.cp_level.empty                       90
+    ok   cg_reset.cp_level.full                        34
+    ok   cg_reset.cp_level.partial                     56
+    ok   cg_reset.cp_traffic.running                   54
+    ok   cg_reset.cp_traffic.stopped                   126
+FUNCTIONAL cg_write                17/17    100.0%
+    ok   cg_write.cp_data.hi                           10602
+    ok   cg_write.cp_data.lo                           10779
+    ok   cg_write.cp_data.ones                         1136
+    ok   cg_write.cp_data.zero                         1121
+    ok   cg_write.cp_full.full                         36683
+    ok   cg_write.cp_full.not_full                     272134
+    ok   cg_write.cp_inc.idle                          259432
+    ok   cg_write.cp_inc.req                           49385
+    ok   cg_write.cp_level.empty                       213411
+    ok   cg_write.cp_level.full                        27563
+    ok   cg_write.cp_level.high                        26016
+    ok   cg_write.cp_level.low                         20538
+    ok   cg_write.cp_level.mid                         21289
+    ok   cg_write.x_inc_full.<idle,full>               10936
+    ok   cg_write.x_inc_full.<idle,not_full>           248496
+    ok   cg_write.x_inc_full.<req,full>                25747
+    ok   cg_write.x_inc_full.<req,not_full>            23638
+RTL branch async_fifo               6/6     100.0%
+RTL branch sync_2ff                 2/2     100.0%
+RTL expr async_fifo                10/10    100.0%
+RTL expr sync_2ff                   2/2     100.0%
+RTL line async_fifo                 3/3     100.0%
+RTL line sync_2ff                   1/1     100.0%
+RTL toggle async_fifo             412/412   100.0%
+RTL toggle sync_2ff                34/34    100.0%

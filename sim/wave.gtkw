@@ -1,0 +1,21 @@
+[timestart] 0
+[size] 1400 640
+[pos] -1 -1
+*-16.650000 226000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_expanded] 0
+tb_top.dut.wclk
+tb_top.dut.wrst_n
+tb_top.dut.winc
+tb_top.dut.wfull
+tb_top.dut.wdata[7:0]
+tb_top.dut.wbin[4:0]
+tb_top.dut.wptr[4:0]
+tb_top.dut.wq2_rptr[4:0]
+tb_top.dut.rclk
+tb_top.dut.rrst_n
+tb_top.dut.rinc
+tb_top.dut.rempty
+tb_top.dut.rdata[7:0]
+tb_top.dut.rbin[4:0]
+tb_top.dut.rptr[4:0]
+tb_top.dut.rq2_wptr[4:0]

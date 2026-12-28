@@ -1,0 +1,10 @@
+sim/obj_*
+sim/cov/
+sim/logs/
+sim/work/
+*.vcd
+*.dat
+*.ucdb
+sim/coverage.txt
+sim/transcript
+sim/seedlogs/
